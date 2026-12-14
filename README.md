@@ -1,0 +1,116 @@
+# Movie Industry Data Analysis and Revenue Prediction
+
+## Project Overview
+
+An end-to-end data science and machine learning
+project focused on analyzing motion picture financial
+performance and predicting box-office revenue using
+production characteristics and historical talent data.
+
+## Objectives
+
+- Analyze movie budgets, revenue, profitability and ROI.
+- Identify factors associated with box-office performance.
+- Evaluate historical actor and director performance.
+- Develop and compare machine learning models.
+- Evaluate forecasting performance using chronological
+  validation.
+
+## Dataset
+
+TMDB 5000 Movies Dataset (Kaggle).
+
+The original movie dataset contains 4,803 records.
+
+## Technologies Used
+
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Scikit-learn
+- XGBoost
+- Joblib
+- Google Colab
+
+## Project Methodology
+
+1. Data cleaning and preprocessing
+2. Exploratory data analysis
+3. Financial performance analysis
+4. Feature engineering
+5. Machine learning model development
+6. Hyperparameter optimization
+7. Historical actor and director feature engineering
+8. Chronological validation
+9. Prediction error and bias analysis
+10. Model export and verification
+
+## Final Model
+
+Historical Gradient Boosting Regressor
+
+- Predictive features: 33
+- Training movies: 2,056
+- Chronological validation movies: 515
+
+## Model Performance
+
+| Metric | Log Scale | Dollar Scale |
+|---|---:|---:|
+| R-squared | 0.5336 | 0.4677 |
+| MAE | 0.9268 | $89.18M |
+| RMSE | 1.2880 | $175.35M |
+| Median Absolute Error | 0.6710 | $36.40M |
+
+## Key Findings
+
+- Production budget accounted for 58.42% of
+  model feature importance.
+- Cast size and crew size were important predictors.
+- Historical actor and director features improved
+  chronological validation performance.
+- Historical features reduced MAE by 2.27%
+  and RMSE by 1.80%.
+
+## Business Applications
+
+- Motion picture financial analysis
+- Preliminary box-office revenue forecasting
+- Film production planning
+- Talent performance evaluation
+- Entertainment industry analytics
+
+## Limitations
+
+The model exhibits systematic revenue underprediction
+and substantial prediction errors for some movies.
+
+The dataset does not fully capture marketing costs,
+distribution strategy, inflation or current market
+conditions.
+
+Historical revenue availability is approximated
+using release dates.
+
+The exported estimator requires the original
+feature-generation workflow.
+
+This project is a research prototype and is not
+intended to guarantee financial outcomes.
+
+## Future Development
+
+- Power BI dashboard
+- Updated movie industry datasets
+- Domestic and international revenue forecasting
+- Prediction uncertainty estimation
+- Complete inference pipeline
+
+## Author
+
+Jerry Jerome
+
+Computer Engineering | Data Science |
+Machine Learning | Entertainment Analytics
