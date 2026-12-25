@@ -1,5 +1,20 @@
 # Movie Industry Data Analysis and Revenue Prediction
 
+## Live Application
+
+[Launch the Movie Revenue Predictor](https://movie-revenue-predictor.streamlit.app)
+
+An interactive machine learning application for
+predicting movie box-office revenue, evaluating
+financial scenarios, estimating profitability,
+calculating ROI, and determining break-even revenue.
+
+Built with Python, scikit-learn, pandas, and
+Streamlit. Deployed on Streamlit Community Cloud.
+
+Predictions are estimates and do not guarantee
+actual financial performance.
+
 ## Project Overview
 
 An end-to-end data science and machine learning
