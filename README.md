@@ -108,6 +108,63 @@ intended to guarantee financial outcomes.
 - Prediction uncertainty estimation
 - Complete inference pipeline
 
+
+## Movie Revenue Prediction Engine
+
+The prediction engine uses a trained Gradient Boosting Regressor to estimate box-office revenue for proposed films.
+
+### Key Capabilities
+
+- Revenue forecasting using 33 model features
+- Production budget sensitivity analysis
+- Genre sensitivity analysis
+- Estimated profitability and ROI
+- Break-even box-office calculations
+- Conservative, base-case, and optimistic scenarios
+- Standalone model verification
+
+### Model Performance
+
+| Metric | Result |
+|---|---:|
+| Training Movies | 2,056 |
+| Validation Movies | 515 |
+| Model Features | 33 |
+| R² (Log Scale) | 0.5336 |
+| R² (Dollar Scale) | 0.4677 |
+| MAE (Log Scale) | 0.9268 |
+| RMSE (Log Scale) | 1.2880 |
+
+### Case Study: Blind Eyes
+
+An independent crime thriller was used to demonstrate the prediction engine.
+
+| Financial Metric | Estimate |
+|---|---:|
+| Production Budget | $3.50M |
+| Marketing Budget | $1.50M |
+| Predicted Box Office | $19.14M |
+| Estimated Profit | $4.57M |
+| Estimated ROI | 91.38% |
+| Break-even Box Office | $10.00M |
+
+Financial estimates assume 50% box-office revenue retention and exclude additional fees and revenue sources.
+
+Predictions are exploratory estimates, not guaranteed financial outcomes. Historical prediction errors remain substantial, and scenario ranges are illustrative rather than statistical confidence intervals.
+
+### Prediction Notebook
+
+[Open Movie Revenue Predictor](Movie_Revenue_Predictor.ipynb)
+
+### Future Development
+
+- Interactive Streamlit application
+- User-friendly movie input interface
+- Automated financial scenario analysis
+- Cloud deployment
+- Improved independent film forecasting
+
+
 ## Author
 
 Jerry Jerome
